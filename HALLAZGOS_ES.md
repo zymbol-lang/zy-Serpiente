@@ -460,7 +460,7 @@ Mejoras al lenguaje Zymbol inspiradas directamente en la experiencia de construi
 
 | ID | Área | Resumen | Estado |
 |----|------|---------|--------|
-| [IDEA-001](#idea-001--sintaxis-de-color-en-) | sintaxis | Constantes de color ANSI como parte del vocabulario de `>>~` | propuesto |
+| [IDEA-001](#idea-001--sintaxis-de-color-en-) | sintaxis | Constantes de color ANSI como parte del vocabulario de `>>~` | **descartado** 2026-12-25 · v0.0.13, D-25 |
 
 ---
 
@@ -483,7 +483,10 @@ Mejoras al lenguaje Zymbol inspiradas directamente en la experiencia de construi
   ```
   Sin cambios en la sintaxis de `>>~` — solo una librería de constantes con nombres legibles.
 - **Impacto estimado:** Mejora de legibilidad en cualquier programa TUI. Sin breaking changes.
-- **Estado:** propuesto
+- **Estado:** **descartado** el 2026-12-25 (v0.0.13, D-25). `BORDE`, `VERDE` y `COMIDA` ya son la respuesta: nombran el color
+  por su papel y en el idioma del programa, y unos nombres en inglés no los sustituirían. Además, los 16 primeros colores los
+  pinta el tema de cada terminal. Lo que faltaba era saber qué número es cada uno, y esa tabla está ahora en
+  `interpreter/GUIDE.md` § Positioned Output.
 
 ---
 
