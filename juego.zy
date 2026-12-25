@@ -31,8 +31,8 @@
         AN = cols  - 2
         AL = filas - 2
 
-        fila_c = AL / 2 + 1
-        col_c  = AN / 2 + 1
+        fila_c = AL /! 2 + 1
+        col_c  = AN /! 2 + 1
         ult_filas = filas
         ult_cols  = cols
 
@@ -65,8 +65,8 @@
                     ? filas_act <> ult_filas || cols_act <> ult_cols {
                         AN = cols_act - 2
                         AL = filas_act - 2
-                        fila_c = AL / 2 + 1
-                        col_c  = AN / 2 + 1
+                        fila_c = AL /! 2 + 1
+                        col_c  = AN /! 2 + 1
                         ult_filas = filas_act
                         ult_cols  = cols_act
                         @:main>

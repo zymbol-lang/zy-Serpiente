@@ -108,7 +108,7 @@
     _esquina(filas, AN, AL) {
         ancho = txt::ancho(filas[1])
         alto  = filas$#
-        <~ (2 + (AL - alto) / 2, 2 + (AN - ancho) / 2)
+        <~ (2 + (AL - alto) /! 2, 2 + (AN - ancho) /! 2)
     }
 
     // Un array de `n` copias del color `c`, para los marcos en los
@@ -143,7 +143,7 @@
     _marcador(puntos, AN) {
         insignia = idioma::marcador(puntos)
         ancho = txt::ancho(insignia)
-        col = (AN + 2 - ancho) / 2 + 1
+        col = (AN + 2 - ancho) /! 2 + 1
         >>~ (1, col - 1, 0, BORDE) > "┤"
         >>~ (1, col, 0, COMIDA) > insignia
         >>~ (1, col + ancho, 0, BORDE) > "├"

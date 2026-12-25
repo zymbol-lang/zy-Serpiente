@@ -121,7 +121,7 @@ AN = 78
     @ puntos : [0, 7, 1234] {
         insignia = idioma::marcador(puntos)
         ancho = txt::ancho(insignia)
-        col = (AN + 2 - ancho) / 2 + 1
+        col = (AN + 2 - ancho) /! 2 + 1
         // El corchete izquierdo va en col-1 y el derecho en col+ancho;
         // los dos tienen que caer dentro del borde, que va de 1 a AN+2.
         // EN: brackets at col-1 and col+ancho must both land inside
@@ -131,7 +131,7 @@ AN = 78
             descuadres = descuadres + 1
         }
     }
-    >> "  [" código "] " (idioma::marcador(1234)) "  →  columna " ((AN + 2 - (txt::ancho(idioma::marcador(1234)))) / 2 + 1) ¶
+    >> "  [" código "] " (idioma::marcador(1234)) "  →  columna " ((AN + 2 - (txt::ancho(idioma::marcador(1234)))) /! 2 + 1) ¶
 }
 
 // Rotación del idioma. Parece trivial y no lo es: una función de
